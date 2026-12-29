@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Changed for IDANFLIX between 2026-12-25 and 2026-12-25. See docs/IDANFLIX-CHANGES.md. -->
+<!-- IDANFLIX: only our server, only encrypted, and no certificate somebody added to the TV -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

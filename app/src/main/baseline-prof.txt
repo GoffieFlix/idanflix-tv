@@ -1,0 +1,3 @@
+# IDANFLIX: Android prepares our own screens when the app is installed, as it does for the libraries' code
+HSPLorg/jellyfin/androidtv/idanflix/**->**(**)**
+Lorg/jellyfin/androidtv/idanflix/**;

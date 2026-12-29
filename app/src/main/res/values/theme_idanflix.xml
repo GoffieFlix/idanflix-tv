@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="idanflix_background">#101113</color>
+
+    <!-- What the TV shows before the app draws anything -->
+    <style name="Theme.Idanflix.Start" parent="Theme.Jellyfin">
+        <item name="android:windowBackground">@color/idanflix_background</item>
+    </style>
+</resources>
